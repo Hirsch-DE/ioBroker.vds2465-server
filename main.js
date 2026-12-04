@@ -9,6 +9,7 @@
 const utils = require('@iobroker/adapter-core');
 const vds = require('./lib/vds2465server.js');
 const vdsmeldungen = require('./lib/vds2465.json');
+const { registerUsedResource } = require('./lib/usedResources');
 
 // Load your modules here, e.g.:
 const net = require('node:net');
@@ -210,6 +211,13 @@ class Vds2465Server extends utils.Adapter {
             const text = `Server listening on IP-Adress (TCP): ${servertcp.address().address}:${servertcp.address().port}`;
             this.log.info(text);
             this.setState('info.connection', true, true);
+            void registerUsedResource(
+                this,
+                'tcpPort',
+                this.config.bindIP
+                    ? { port: Number(this.config.bindPort), bind: this.config.bindIP }
+                    : { port: Number(this.config.bindPort) },
+            );
         });
         servertcp.on('error', e => {
             this.log.error(e.message);
