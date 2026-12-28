@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "vds2465-server",
-    "version": "1.1.2",
+    "version": "1.1.3",
     "news": {
+      "1.1.3": {
+        "en": "The used port is reported to js-controller 8, which warns when a port is used twice\ndevDependencies updated",
+        "de": "Der verwendete Port wird an js-controller 8 gemeldet, der eine Warnung ausgibt, wenn ein Port zweimal verwendet wird.\ndevDependencies aktualisiert",
+        "ru": "Информация об используемом порте передается в js-controller 8, который выдает предупреждение, если порт используется дважды.\nЗависимости для разработки обновлены.",
+        "pt": "A porta utilizada é reportada ao js-controller 8, que emite um aviso quando uma porta é utilizada duas vezes.\ndevDependencies atualizadas",
+        "nl": "De gebruikte poort wordt gerapporteerd aan js-controller 8, die een waarschuwing geeft wanneer een poort twee keer wordt gebruikt.\ndevDependencies bijgewerkt",
+        "fr": "Le port utilisé est signalé à js-controller 8, qui émet un avertissement lorsqu'un port est utilisé deux fois.\nDépendances de développement mises à jour",
+        "it": "La porta utilizzata viene segnalata a js-controller 8, che emette un avviso quando una porta viene utilizzata due volte.\nDipendenze di sviluppo aggiornate",
+        "es": "El puerto utilizado se notifica a js-controller 8, que emite una advertencia cuando un puerto se utiliza dos veces.\nDependencias de desarrollo actualizadas",
+        "pl": "Używany port jest zgłaszany do kontrolera js 8, który ostrzega, gdy port jest używany dwukrotnie\nZaktualizowano zależności deweloperskie",
+        "uk": "Використаний порт повідомляється js-controller 8, який попереджає, коли порт використовується двічі.\nЗалежності розробника оновлено",
+        "zh-cn": "已使用的端口会报告给 js-controller 8，当端口被使用两次时，js-controller 8 会发出警告。\n开发依赖项已更新"
+      },
       "1.1.2": {
         "en": "devDependencies updated\nAdd node.js version 26 in testing\nchange setTimeout in this.setTimeout",
         "de": "devAbhängigkeiten aktualisiert\nHinzufügen von node.js Version 26 im Test\nsetTimeout in this.setTimeout ändern",
@@ -80,19 +93,6 @@
         "pl": "Aktualizacja pakietów\nPersonalizacja projektu",
         "uk": "Пакети оновлені\nНалаштування дизайну",
         "zh-cn": "更新软件包\n設計客製化"
-      },
-      "1.0.0": {
-        "en": "Packages updated\nMinimum node.js version is 18.x",
-        "de": "Pakete aktualisiert\nMinimal node.js version ist 18.x",
-        "ru": "Обновленные пакеты\nМинимальная версия node.js - 18.x",
-        "pt": "Pacotes atualizados\nA versão mínima do node.js é 18.x",
-        "nl": "Pakketten bijgewerkt\nMinimale node.js versie is 18.x",
-        "fr": "Mise à jour des paquets\nLa version minimum node.js est 18.x",
-        "it": "Pacchetti aggiornati\nVersione minima node.js è 18.x",
-        "es": "Paquetes actualizados\nVersión mínima node.js es 18.x",
-        "pl": "Aktualizacja pakietów\nMinimalna node.js wersja 18.x",
-        "uk": "Пакети оновлені\nМінімальний вузол.js версія 18.x",
-        "zh-cn": "更新软件包\n最小节点.js版本为18.x"
       }
     },
     "titleLang": {

@@ -1,4 +1,7 @@
 # Older changes
+### 1.0.0
+* (Hirsch-DE) Packages updated
+* (Hirsch-DE) Minimum node.js version is 18.x
 ### 0.1.10
 * (Hirsch-DE) Fix VdSServiceRequest
 ### 0.1.9
