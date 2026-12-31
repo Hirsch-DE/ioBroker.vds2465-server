@@ -12,34 +12,33 @@
 
 ## vds2465-server adapter for ioBroker
 
-Empfänger von VdS2465-Meldungen
+Receiver for VdS2465 Messages
 
-Der Adapter empfängt Meldungen von Wählgeräten mit dem VdS2465-S2 Protokoll.
-Dabei sind folgende Varianten möglich
-1. bedarfsgesteuert unverschlüsselt
-1. stehend unverschlüsselt
-1. bedarfsgesteuert verschlüsselt (AES-128-Bit)
-1. stehend verschlüsselt (AES-128-Bit)
+The adapter receives messages from alarm transmission equipment (dialers) using the VdS2465-S2 protocol.
+The following variants are supported:
+1. Demand-based, unencrypted
+2. Persistent (dedicated) connection, unencrypted
+3. Demand-based, encrypted (AES-128-bit)
+4. Persistent (dedicated) connection, encrypted (AES-128-bit)
 
-Bei stehenden Verbindungen kann vom Adapter aus der Status von Eingängen und Ausgängen abgefragt, sowie bei Ausgängen der Zustand umgeschaltet werden.
+With persistent connections, the adapter can query the status of inputs and outputs, and toggle the state of the outputs.
 
-Die Relais werden über die Adapter-Konfiguration als Objekt angelegt.
+Relays are configured as objects within the adapter settings.
 
-Es werden zusätzliche Inhalte wie
-- Priorität
-- Fehlermeldungen
-- Testmeldung
-- Datum und Uhrzeit
-- Zeichenfolge
-- Herstelleridentifikation
-- Gerätemerkmale
-- Transportdienstkennung
-- Telegrammzähler
+Additional data, such as the following, is processed:
+- Priority
+- Error messages
+- Test messages
+- Date and time
+- Character strings
+- Manufacturer identification
+- Device characteristics
+- Transport service identifier
+- Telegram counter
 
-ausgewertet.
+The adapter also supports the "Service Request" function, which can be enabled on certain alarm transmission devices—even when using the legacy VdS2465 protocol.
 
-Von diesem Adapter wird auch das "Service Request" unterstützt, welches in einigen Wählgeräten auch beim alten VdS2465-Protokoll aktiviert werden kann.
-
+[Readme in Deutsch](README_DE.md)
 
 ## Changelog
 ### 1.1.3
@@ -70,7 +69,7 @@ Von diesem Adapter wird auch das "Service Request" unterstützt, welches in eini
 ## License
 MIT License
 
-Copyright (c) 2022-2026 Hirsch-DE <github731@hirschfeldonline.de>
+Copyright (c) 2022-2027 Hirsch-DE <github731@hirschfeldonline.de>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
