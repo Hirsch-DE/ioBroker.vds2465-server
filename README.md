@@ -12,6 +12,8 @@
 
 ## vds2465-server adapter for ioBroker
 
+[Deutsch](README_DE.md)
+
 Receiver for VdS2465 Messages
 
 The adapter receives messages from alarm transmission equipment (dialers) using the VdS2465-S2 protocol.
@@ -38,7 +40,6 @@ Additional data, such as the following, is processed:
 
 This adapter also supports the "Service Request" function, which can be activated in some dialers even with the older VdS2465 protocol.
 
-[Readme in Deutsch](README_DE.md)
 
 ## Changelog
 ### 1.1.3
