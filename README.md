@@ -36,7 +36,7 @@ Additional data, such as the following, is processed:
 - Transport service identifier
 - Telegram counter
 
-The adapter also supports the "Service Request" function, which can be enabled on certain alarm transmission devices—even when using the legacy VdS2465 protocol.
+This adapter also supports the "Service Request" function, which can be activated in some dialers even with the older VdS2465 protocol.
 
 [Readme in Deutsch](README_DE.md)
 
